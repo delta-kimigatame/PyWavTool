@@ -369,3 +369,6 @@ FodyWeavers.xsd
 /profile
 /PyWavTool/testdata/test.dat
 /test_token.txt
+
+# Other
+build
